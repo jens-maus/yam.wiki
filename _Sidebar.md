@@ -2,7 +2,7 @@
 * [[Home]]
 
 **Getting Started**
-* [[How To Use YAM]]
+* [What is E-Mail?](Documentation-What-is-e-mail)
 
 **Troubleshooting**
 * [[FAQ]]
