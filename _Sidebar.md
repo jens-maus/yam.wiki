@@ -5,7 +5,7 @@
 * [[How To Use YAM]]
 
 **Troubleshooting**
-* [[Understanding YAM]]
+* [[FAQ]]
 
 **Advanced use of YAM**
 
