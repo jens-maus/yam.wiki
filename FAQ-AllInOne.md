@@ -1,0 +1,5 @@
+[[Include(FAQ/General Questions)]]
+[[Include(FAQ/Installing YAM)]]
+[[Include(FAQ/Using YAM)]]
+[[Include(FAQ/ARexx Scripting)]]
+[[Include(FAQ/Debugging)]]
