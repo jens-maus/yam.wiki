@@ -1,7 +1,7 @@
 # Features
 The following list is a short summarise of the currently available  features YAM provides in its latest version available:
 
-*General features:*
+**General features:**
  * Straightforward installation and configuration, taking only a  few minutes to set everything up.
  * Runs "Out-of-the-Box" without  any installation or Assign required for expert users.
  * Easy  operation using toolbar buttons, menus, keyboard and drag&drop  functionality.
@@ -32,7 +32,7 @@ The following list is a short summarise of the currently available  features YAM
  * Localised  to many languages.
  * ... and much, much more
 
-*Technical  highlights:*
+**Technical  highlights:**
  * Fully buffered TCP/IP interface with non-blocking I/O socket  connections.
  * POP3 compliant post office protocol implementation.
    * TLSv1/SSLv3  secure layer connection support (requires AmiSSL v3) either by direct  connection to port 993 or by using the STLS compliant SSL implementation  through normal port 110 connections.
