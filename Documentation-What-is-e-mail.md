@@ -9,7 +9,6 @@ several million people world-wide by e-mail.  Users of other networks,
 such as Compuserve and T-Online, are connected to the Internet through
 "gateways".
 
-[](#FixHeader)
 ## Make up of a message header
 Every e-mail starts with a header which is separated from the
 actual message body by a blank line.  YAM constructs this header
@@ -107,7 +106,7 @@ Name and Version of the sender's mail program.
 ```
 
 This field should state concisely the topic of the message.  Giving
-a clear and informative Subject is a mark of good style [[#FixNetiquette|Netiquette]].
+a clear and informative Subject is a [mark of good style](#e-mail-netiquette).
 
 ```
  Mime-Version: 1.0
@@ -115,12 +114,11 @@ a clear and informative Subject is a mark of good style [[#FixNetiquette|Netique
  Content-Type: text/plain; charset=iso-8859-1
 ```
 
-These fields indicate that the message is set out in [[#FixMime|MIME]] format.
+These fields indicate that the message is set out in [MIME format](#what-is-mime).
 In this example, it contains plain text in the ISO-Latin-1 character
 set and characters which cannot be represented using 7 bits are encoded
 as 'Quoted-printable'.
 
-[](#FixProtocols)
 ## Mail protocols
 YAM uses the Simple Mail Transfer Protocol (SMTP) in order to send
 your mail to the SMTP server, which also uses SMTP to transmit your
@@ -156,7 +154,6 @@ both computers are ready to receive messages.  Unless you run YAM and
 your Amiga 24 hours a day and seven days a week, SMTP would not be
 particularly suitable for you.
 
-[](#FixMime)
 ## What is MIME?
 MIME stands for _Multipurpose Internet Mail Extensions_.  MIME serves
 two main purposes: it allows one mail application to tell another what
@@ -223,7 +220,6 @@ The subtype gives additional information about the type of data:
 By looking at the *Content-Type:* header, a mail program can select
 the most suitable utility to display an attached file.
 
-[](#FixPgp)
 ## Encrypting with PGP
 In order to ensure that the e-mail cannot be read by anyone other
 than the recipient, it is necessary to encrypt the transmission.  Is
@@ -277,8 +273,7 @@ __Related topics:__
  * Installing PGP 2.6.x
  * Installing PGP 5.0i
 
-[](#FixNetiquette)
-## E-mail netiquette
+## E-mail Netiquette
 - Keep your messages short and to the point.
 
 - Give the message a concise and meaningful *Subject:* header,
