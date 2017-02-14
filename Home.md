@@ -1,5 +1,5 @@
 
-# The Yet Another Mailer (YAM) User Guide
+# Yet Another Mailer (YAM) User Guide
 _This page is meant to serve as a starting point for all documentation regarding YAM usage. The guide is a free document, a collaborative effort anyone can contribute. If you want to help by translating the documentation, please check the [Localization](Localization#HowTotranslatetheonlinedocumentation) page._
 
 ## Introduction
