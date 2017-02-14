@@ -11,7 +11,7 @@ YAM is distributed in six LhA archives:
 with 'x' being the revision of the YAM2 version.
 
 ## Installation by using the installer
-Open the 'Install' folder, double-click the 'Install-YAM' icon and follow the instructions given by the installer. If you have already installed an older version of YAM, please restart your Amiga after the installation of YAM.
+Open the `Install` folder, double-click the `Install-YAM` icon and follow the instructions given by the installer. If you have already installed an older version of YAM, please restart your Amiga after the installation of YAM.
 
 ## Manual installation
 If you don't have the Amiga Installer or for some reason you are unable or unwilling to use it, proceed as follows:
