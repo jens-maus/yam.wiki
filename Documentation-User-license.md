@@ -1,8 +1,9 @@
+# YAM user license
 
-# User license
+```
 YAM - Yet Another Mailer  
 Copyright (C) 1995-2000 Marcel Beck  
-Copyright (C) 2000-2012 YAM Open Source Team  
+Copyright (C) 2000-2017 YAM Open Source Team  
 
 This program is free software; you can redistribute it and/or modify  
 it under the terms of the GNU General Public License as published by  
@@ -18,12 +19,10 @@ You should have received a copy of the GNU General Public License
 along with this program; if not, write to the  Free Software  
 Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  
 USA  
-
-
-[](#FixMui)
-## About MUI
 ```
 
+## About MUI
+```
                           This application uses
 
                         MUI - MagicUserInterface
