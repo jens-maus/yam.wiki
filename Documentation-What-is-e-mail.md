@@ -302,14 +302,14 @@ __Related topics:__
   provided that they don't make the message unintelligible.
   The following are often used:
 
-            IMHO   (in my humble opinion)\\
-            BTW    (by the way)\\
-            FYI    (for your information)\\
-            AFAIK  (as far as I know)\\
-            ASAP   (as soon as possible)\\
-            CU     (see you)\\
+            IMHO   (in my humble opinion)
+            BTW    (by the way)
+            FYI    (for your information)
+            AFAIK  (as far as I know)
+            ASAP   (as soon as possible)
+            CU     (see you)
 
-- Use the ;-) smiley (winky?) to denote a touch of irony which could
+- Use the `;-)` smiley (winky?) to denote a touch of irony which could
   otherwise easily be misinterpreted.
 
 - Be tolerant of people's failings, e.g. in spelling, grammar, expression
