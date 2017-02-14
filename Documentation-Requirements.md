@@ -14,7 +14,7 @@
    - [TextEditor.mcc](https://github.com/amiga-mui/texteditor)
    - [TheBar.mcc](https://github.com/amiga-mui/thebar)
  * AmiTCP compatible TCP/IP stack ([AmiTCP](http://aminet.net/package/comm/net/AmiTCP-bin-30b2), [http://aminet.net/package/comm/tcp/Miami32b-020 Miami[[DX]]], [TermiteTCP](http://aminet.net/package/biz/demo/TermiteTCPDemo), RoadShow)
- * [codesets.library](http://sf.net/projects/codesetslib/files/latest/download)
+ * [codesets.library](https://github.com/jens-maus/libcodesets)
  * optional: [XPK](http://aminet.net/package/util/pack/xpk_User) for compression of articles
  * optional: [PGP 2.6](http://ftp.gwdg.de/pub/misc/pgp/2.x/amiga/) or [PGP 5.0](http://ftp.gwdg.de/pub/misc/pgp/5.0/amiga/) for encryption and signing messages
  * optional: [AmiSSL](https://github.com/jens-maus/amissl) for TLSv1/SSLv3 security layers over SMTP/POP
