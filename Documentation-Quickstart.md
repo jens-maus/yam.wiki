@@ -22,7 +22,7 @@ If you have used YAM before, you probably can skip this chapter.
 
  3. The program must be configured before you can do anything else.
     Choose '[[Configuration|Configuration]]' from the '[[Menus#FixMainSettings|Settings]]' menu or simply click
-    the button [[Image(http://yam.ch/export/HEAD/trunk/resources/themes/default/toolbar/tb_Config)]] to open the configuration
+    the button ![tb_Config](https://github.com/jens-maus/yam/blob/master/dist/common/YAM/Resources/Themes/default/toolbar/tb_Config) to open the configuration
     window.  The sheet which then appears is called '[[Configuration#FixFirstSteps|First  Steps]]',
     and this is where you must enter the information needed for data
     transfer.  Following our example this is:
@@ -52,7 +52,7 @@ If you have used YAM before, you probably can skip this chapter.
     data to allow you to write your first message.
 
  6. After saving the settings you're back in the main window.  Click
-    the button 'Write' [[Image(http://yam.ch/export/HEAD/trunk/resources/themes/default/toolbar/tb_NewMail)]] or choose 'New'
+    the button 'Write' ![tb_NewMail](https://github.com/jens-maus/yam/blob/master/dist/common/YAM/Resources/Themes/default/toolbar/tb_NewMail) or choose 'New'
     from the 'Message' menu.  The [[Windows/Writewindow|editor window]] will open.  Insert
     the e-mail address of the recipient into the 'To' textfield (e.g.
     'jdoe\@example.com').  Normally of course you would put someone
@@ -75,19 +75,19 @@ If you have used YAM before, you probably can skip this chapter.
  8. Now start Miami and connect to the Internet.  Open the 'Outgoing'
     folder by clicking on 'Outgoing' in the folder list contained in
     the main window.  Send the message by clicking the 'Send' button
-    [[Image(http://yam.ch/export/HEAD/trunk/resources/themes/default/toolbar/tb_SendAll)]].  The transfer status
+    ![tb_SendAll](https://github.com/jens-maus/yam/blob/master/dist/common/YAM/Resources/Themes/default/toolbar/tb_SendAll).  The transfer status
     window will appear and report progress as YAM logs in on the
     mail server and sends the message.
 
  9. As you've probably noticed the mail has vanished from the
     'Outgoing' folder.  Don't panic!  It has been moved to the 'Sent'
     folder.  The letter symbol in the list has a little stamp on it
-    now [[Image(http://yam.ch/export/HEAD/trunk/resources/themes/default/status/status_sent)]], 
+    now ![status_sent](https://github.com/jens-maus/yam/blob/master/dist/common/YAM/Resources/Themes/default/status/status_sent), 
     which means that the message has been sent successfully.
 
 10. When you double-click the message, the [[Windows/Readwindow|read window]] will open. You should be able to recognize the text written by you. The lines in the upper part of the message have been inserted by YAM and contain data needed for mail transfer (the so-called "headers").
 
-11. Since you've written the mail to yourself you should start looking for new mail now.  Click the read window to the background or close it, then click on the 'Get' button [[Image(http://yam.ch/export/HEAD/trunk/resources/themes/default/toolbar/tb_GetMail)]].
+11. Since you've written the mail to yourself you should start looking for new mail now.  Click the read window to the background or close it, then click on the 'Get' button ![tb_GetMail](https://github.com/jens-maus/yam/blob/master/dist/common/YAM/Resources/Themes/default/toolbar/tb_GetMail).
 
 12. The transfer status window you saw before opens again and you can watch how YAM downloads your mail from the mail server.  Provided that everything runs as it should, a requester will open up with the message that you  have received new mail.  You can read the mail in the 'Incoming' folder.
 
