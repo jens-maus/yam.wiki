@@ -1,9 +1,6 @@
 
 # The Yet Another Mailer (YAM) User Guide
-```
-//This page is meant to serve as a starting point for all documentation regarding YAM usage. The guide is a free document, a collaborative effort, and a part of the [YAM Project](http://yam.ch) itself.
-If you want to help by translating the documentation, please check the [Localization](Localization#HowTotranslatetheonlinedocumentation) page.//
-```
+_This page is meant to serve as a starting point for all documentation regarding YAM usage. The guide is a free document, a collaborative effort anyone can contribute. If you want to help by translating the documentation, please check the [Localization](Localization#HowTotranslatetheonlinedocumentation) page._
 
 ## Introduction
 YAM (Yet Another Mailer) is a MIME-compliant open-source Internet email client written for AmigaOS-based computer systems that lets you send and receive electronic mail over the Internet and maintain archives of messages in your computer.
@@ -46,7 +43,6 @@ And now, after even more years the development of YAM has advanced some more and
 
 ## Support and Other Sources of Information
  * [YAM FAQ](FAQ) — A collection of Frequently Asked Questions.
- * [[/discussion|Discussion]] – Discussion forum to ask questions.
- * [[/newticket|Bug Report]] – For reporting problems and requesting new features.
+ * [Bug Reports](https://github.com/jens-maus/yam/issues) – For reporting problems and requesting new features.
 
-If you are looking for a good place to ask a question about YAM, look no further than the [MailingLists](MailingLists). It provides a friendly environment to discuss openly among YAM users and developers. Furthermore, this website is also hosting an [[forum](http://forum.yam.ch/|online)] in which you can discuss your problems after having registered a user name.
+If you are looking for a good place to ask a question about YAM, look no further than the [MailingLists](MailingLists). It provides a friendly environment to discuss openly among YAM users and developers.
