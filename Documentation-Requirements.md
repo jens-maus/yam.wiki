@@ -7,7 +7,7 @@
 
 ## Software
  * AmigaOS 3.0 (Kickstart V39) or higher
- * Magic User Interface (MUI) 3.8 or higher
+ * [Magic User Interface](http://muidev.de/) (MUI) 3.8 or higher
  * MUI custom classes:
    - [BetterString.mcc](https://github.com/amiga-mui/betterstring)
    - [NList classes](https://github.com/amiga-mui/nlist)
